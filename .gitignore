@@ -1,0 +1,12 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+
+# Frontend / Node
+node_modules/
+
+# Secrets / Local config
+.env
+appsettings.Development.json
